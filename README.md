@@ -1,5 +1,3 @@
-Live Wallpaper Launcher
-
 A lightweight Bash script to bring your Linux desktop to life. This script allows you to use videos (MP4, MKV, WebM), GIFs, or static images as your wallpaper (and other X11-based environments). It features a toggle behavior, random selection from a folder, and proper window layering to stay behind your icons.
 
 ## ✨ Features
